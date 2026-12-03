@@ -1,0 +1,30 @@
+ROTA360 — versão inicial (MVP)
+
+ARQUIVOS
+- index.html: aplicativo e interface.
+- manifest.webmanifest: configuração de instalação PWA.
+- sw.js: cache básico para abertura offline.
+
+COMO TESTAR NO COMPUTADOR
+1. Abra index.html em um navegador moderno. O armazenamento IndexedDB funciona localmente.
+2. Para testar instalação PWA e service worker, publique os três arquivos em uma hospedagem HTTPS.
+3. No Android, abra o endereço HTTPS no Chrome e use "Instalar app" ou "Adicionar à tela inicial".
+
+IMPORTANTE
+- Os dados ficam no armazenamento local do navegador/aparelho. Limpar dados do navegador pode apagá-los.
+- Faça backup regularmente pela área Backup.
+- Não há sincronização automática entre aparelhos.
+- O modo offline permite registros depois que os arquivos do app foram carregados/cacheados.
+- Mapas/estimativa de rota ainda não foram integrados nesta primeira versão.
+- PDF é gerado pelo recurso Imprimir/Salvar em PDF do navegador.
+- O consumo é uma estimativa simples baseada na quilometragem de viagens encerradas e litros registrados; para maior precisão, registre abastecimentos completos e confira o método de apuração.
+- O resultado é simplificado, não lucro líquido. Só considera valores lançados no app.
+- Esta é uma primeira versão funcional para testes, não um sistema auditado. Teste com dados fictícios antes de confiar nela para controles reais.
+
+Próximas melhorias recomendadas:
+- edição e exclusão individual de lançamentos;
+- edição de viagens e registro de quilometragem por trecho;
+- validação de abastecimento completo/parcial para consumo;
+- cálculo e alertas de manutenção por km/data;
+- filtros e consolidação por períodos rigorosamente definidos;
+- ícones PWA próprios e testes em Android real.
